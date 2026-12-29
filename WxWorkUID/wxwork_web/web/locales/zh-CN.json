@@ -1,0 +1,48 @@
+{
+  "title": "WxWorkUID · 企微控制中心",
+  "subtitle": "管理企业微信智能机器人长连接与 wecom-cli 全量办公能力",
+  "actions": {
+    "refresh": "刷新状态",
+    "authSync": "同步 CLI 授权",
+    "doctor": "环境自检",
+    "reconnect": "重连",
+    "refreshIdentities": "刷新名称缓存",
+    "probeCaps": "探测授权能力",
+    "loadSchema": "加载 CLI 服务目录"
+  },
+  "sections": {
+    "bots": "机器人长连接",
+    "cli": "wecom-cli 运行环境",
+    "identities": "最近成员与昵称解析",
+    "capabilities": "能力权限探测",
+    "schema": "CLI 动态服务目录"
+  },
+  "cli": {
+    "installed": "CLI 安装状态",
+    "version": "版本号",
+    "auth": "授权状态",
+    "identity": "当前身份",
+    "ownerUserid": "授权人 UserID",
+    "masterStatus": "Masters 权限"
+  },
+  "state": {
+    "online": "在线",
+    "offline": "离线",
+    "kicked": "被顶下线",
+    "authorized": "已授权",
+    "unauthorized": "未授权",
+    "yes": "已安装",
+    "no": "未安装",
+    "loading": "加载中...",
+    "inMasters": "已入 Masters",
+    "notInMasters": "未入 Masters"
+  },
+  "empty": {
+    "bots": "尚未启动任何企业微信机器人，请先在插件配置中填写 BotID 与 Secret。",
+    "identities": "暂无最近交互成员记录；收到消息后将自动展示 userid 与昵称解析结果。"
+  },
+  "toast": {
+    "done": "操作已完成",
+    "failed": "请求失败"
+  }
+}

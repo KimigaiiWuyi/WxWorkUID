@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>WxWorkUID</title>
+    <script src="/plugin-pages/_sdk/gshub-plugin.js"></script>
+    <link rel="stylesheet" href="./app.css" />
+</head>
+
+<body>
+    <div class="page">
+        <header class="header">
+            <div>
+                <h1 id="titleText">WxWorkUID</h1>
+                <p id="subtitleText" class="muted"></p>
+            </div>
+            <div class="actions">
+                <button id="refreshBtn" class="btn" type="button"></button>
+                <button id="authSyncBtn" class="btn primary" type="button"></button>
+                <button id="doctorBtn" class="btn" type="button"></button>
+            </div>
+        </header>
+
+        <section class="grid-two">
+            <div class="panel">
+                <div class="panel-head">
+                    <h2 id="botsHeading"></h2>
+                    <span id="botsCount" class="badge">0</span>
+                </div>
+                <div id="botsList" class="stack"></div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-head">
+                    <h2 id="cliHeading"></h2>
+                    <span id="cliBadge" class="badge">...</span>
+                </div>
+                <div id="cliInfo" class="kv-list"></div>
+                <div id="doctorOut" class="code-box" hidden></div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2 id="identitiesHeading"></h2>
+                <button id="refreshIdentitiesBtn" class="btn" type="button"></button>
+            </div>
+            <div id="identitiesList" class="stack"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2 id="capsHeading"></h2>
+                <button id="probeCapsBtn" class="btn" type="button"></button>
+            </div>
+            <div id="capsGrid" class="cap-grid"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-head">
+                <h2 id="schemaHeading"></h2>
+                <button id="loadSchemaBtn" class="btn" type="button"></button>
+            </div>
+            <div id="schemaList" class="schema-grid"></div>
+        </section>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script src="./app.js"></script>
+</body>
+
+</html>

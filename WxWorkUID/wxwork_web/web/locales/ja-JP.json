@@ -1,0 +1,48 @@
+{
+  "title": "WxWorkUID · WeCom コントロールセンター",
+  "subtitle": "WeCom インテリジェントボット長接続と wecom-cli 全機能を管理します",
+  "actions": {
+    "refresh": "更新",
+    "authSync": "CLI 認証同期",
+    "doctor": "環境診断",
+    "reconnect": "再接続",
+    "refreshIdentities": "名前キャッシュ更新",
+    "probeCaps": "権限チェック",
+    "loadSchema": "CLI スキーマ読込"
+  },
+  "sections": {
+    "bots": "WebSocket ボット",
+    "cli": "wecom-cli 実行環境",
+    "identities": "最近のユーザーと名前解決",
+    "capabilities": "機能権限状態",
+    "schema": "CLI サービス一覧"
+  },
+  "cli": {
+    "installed": "インストール",
+    "version": "バージョン",
+    "auth": "認証状態",
+    "identity": "現在の ID",
+    "ownerUserid": "認証者 UserID",
+    "masterStatus": "Masters 権限"
+  },
+  "state": {
+    "online": "オンライン",
+    "offline": "オフライン",
+    "kicked": "切断済み",
+    "authorized": "認証済み",
+    "unauthorized": "未認証",
+    "yes": "あり",
+    "no": "なし",
+    "loading": "読み込み中...",
+    "inMasters": "Masters 登録済",
+    "notInMasters": "Masters 未登録"
+  },
+  "empty": {
+    "bots": "起動中のボットがありません。プラグイン設定で BotID と Secret を設定してください。",
+    "identities": "最近のユーザー履歴はありません。メッセージ受信後に userid と表示名が記録されます。"
+  },
+  "toast": {
+    "done": "完了しました",
+    "failed": "リクエスト失敗"
+  }
+}

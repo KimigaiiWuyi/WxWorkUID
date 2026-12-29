@@ -1,0 +1,48 @@
+{
+  "title": "WxWorkUID · WeCom Control Center",
+  "subtitle": "Manage WeCom intelligent bot WebSocket links and full wecom-cli workspace tools",
+  "actions": {
+    "refresh": "Refresh",
+    "authSync": "Sync CLI Auth",
+    "doctor": "Run Doctor",
+    "reconnect": "Reconnect",
+    "refreshIdentities": "Refresh Name Cache",
+    "probeCaps": "Probe Capabilities",
+    "loadSchema": "Load CLI Schema"
+  },
+  "sections": {
+    "bots": "WebSocket Bots",
+    "cli": "wecom-cli Runtime",
+    "identities": "Recent Users & Name Resolution",
+    "capabilities": "Capability Permissions",
+    "schema": "Dynamic CLI Services"
+  },
+  "cli": {
+    "installed": "CLI Installed",
+    "version": "Version",
+    "auth": "Auth Status",
+    "identity": "Identity",
+    "ownerUserid": "Owner UserID",
+    "masterStatus": "Masters Auth"
+  },
+  "state": {
+    "online": "Online",
+    "offline": "Offline",
+    "kicked": "Kicked",
+    "authorized": "Authorized",
+    "unauthorized": "Unauthorized",
+    "yes": "Installed",
+    "no": "Missing",
+    "loading": "Loading...",
+    "inMasters": "In Masters",
+    "notInMasters": "Not in Masters"
+  },
+  "empty": {
+    "bots": "No active WeCom bots. Configure BotID and Secret in plugin settings first.",
+    "identities": "No recent speakers yet. Incoming messages will populate userids and resolved names here."
+  },
+  "toast": {
+    "done": "Completed",
+    "failed": "Request failed"
+  }
+}

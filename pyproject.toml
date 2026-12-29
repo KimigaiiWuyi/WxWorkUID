@@ -1,0 +1,18 @@
+[project]
+name = "gscore-wxwork-uid"
+version = "1.0.0"
+description = "早柚核心（GsCore）企业微信智能机器人适配器与全量 wecom-cli 办公能力插件"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "websockets>=13.1",
+    "httpx>=0.24.0",
+    "cryptography>=45.0.0",
+    "msgspec>=0.18.0",
+    "pillow>=10.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

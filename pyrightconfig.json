@@ -1,0 +1,6 @@
+{
+  "include": ["WxWorkUID", "tests"],
+  "extraPaths": ["tests", "../../..", "../../../gsuid_core", "../../../packages/gscore-sdk"],
+  "typeCheckingMode": "basic",
+  "pythonVersion": "3.11"
+}
