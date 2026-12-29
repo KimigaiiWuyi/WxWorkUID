@@ -1,3 +1,3 @@
 """WxWorkUID 版本常量。"""
 
-WxWorkUID_version = "1.0.0"
+WxWorkUID_version = "0.0.1"

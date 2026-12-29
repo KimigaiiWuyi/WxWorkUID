@@ -1,6 +1,6 @@
 [project]
 name = "gscore-wxwork-uid"
-version = "1.0.0"
+version = "0.0.1"
 description = "早柚核心（GsCore）企业微信智能机器人适配器与全量 wecom-cli 办公能力插件"
 readme = "README.md"
 license = { text = "MIT" }
