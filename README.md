@@ -63,4 +63,4 @@
 + 如果本插件对你有帮助，不要忘了点个Star~
 + 本项目仅供学习使用，请勿用于商业用途
 + [爱发电](https://afdian.com/a/KimigaiiWuyi)
-+ MIT License ©[@KimigaiiWuyi](https://github.com/KimigaiiWuyi)
++ [MIT License](LICENSE) ©[@KimigaiiWuyi](https://github.com/KimigaiiWuyi)
